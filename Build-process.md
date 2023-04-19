@@ -29,7 +29,7 @@ The file `open_source.elf` is obtained via linking. The appropriate command is
 
 As said above, gcc is here called to link (spoiler: static archive files). The arguments are:
 * `-o open_source.elf` specifies the output file (matches with our expected output)
-* `-T _best1000.lds` specifies a linker script, typical for embedded platforms where you want files to be at specific places
+* `-T _best1000.lds` specifies a linker script, typical for embedded platforms where you want code and data to be at specific places
 * `-static` disables dynamic linking
 * `-mthumb` sets the default code generation mode to Thumb (a restricted, more compact subset of the ARM instruction set)
 * `-mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard` specifies details of the hardware platform (CPU, floating-point processor, use hardware instructions for floats)
