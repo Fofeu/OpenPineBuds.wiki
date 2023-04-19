@@ -13,7 +13,7 @@ The build process is the result of calling `arm-none-eabi-objcopy -R
 
 The program `arm-none-eabi-objcopy`, as the name suggests, copies a
 binary file, but can also apply some transformations. Here, the arguments are:
-* `-R .trc_str` which removes the section `.trc_str`
+* `-R .trc_str` which removes the section `.trc_str` (why ?)
 * `-O binary` which specifies the output format, here binary (i.e. an "actual" program)
 * `open_source.elf` the input of `objcopy`
 * `open_source.bin` the output of `objcopy`
