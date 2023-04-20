@@ -33,7 +33,7 @@ As said above, gcc is here called to link (spoiler: static archive files). The a
 * `-static` disables dynamic linking
 * `-mthumb` sets the default code generation mode to Thumb (a restricted, more compact subset of the ARM instruction set)
 * `-mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard` specifies details of the hardware platform (CPU, floating-point processor, use hardware instructions for floats)
-* `--specs=nano.specs` ???
+* `--specs=nano.specs` Instructs GCC to use a "nano libraries" for the standard library, i.e. a smaller variant of the libc and consorts
 * `-Wl,-X,--no-wchar-size-warning,--build-id,-Map=open_source.map,--gc-sections,--whole-archive` Arguments for the linker, in order:
   * Discard temporary local symbols (probably to save space)
   * ???
