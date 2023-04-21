@@ -48,7 +48,7 @@ As said above, gcc is here called to link (spoiler: static archive files). The a
 * `utils/list/built-in.a` Utility library for a linked list of `void*`
 * `services/multimedia/built-in.a` ???
 * `utils/intersyshci/built-in.a` ???
-* `utils/libc/built-in.a` ???
+* `utils/libc/built-in.a` Re-definition of libc functions using `export_fn_rom`
 * `rtos/built-in.a` The real-time kernel (RTX5)
 * `utils/crash_catcher/built-in.a` ???
 * `utils/xyzmodem/built-in.a` ???
