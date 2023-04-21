@@ -53,7 +53,7 @@ As said above, gcc is here called to link (spoiler: static archive files). The a
 * `utils/crash_catcher/built-in.a` Hardware Fault handler (useful for debugging ?)
 * `utils/xyzmodem/built-in.a` Used for transferring something over UART ???
 * `config/built-in.a` ???
-* `utils/boot_struct/built-in.a` ???
+* `utils/boot_struct/built-in.a` Something todo with the boot procedure maybe ???
 * `build_info.o` ???
 * `-Wl,--no-whole-archive` Disables the previous `--whole-archive`(i.e. return to normal behaviour)
 * `-lstdc++` Link to C++ runtime
