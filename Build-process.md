@@ -54,7 +54,7 @@ As said above, gcc is here called to link (spoiler: static archive files). The a
 * `utils/xyzmodem/built-in.a` Used for transferring something over UART ???
 * `config/built-in.a` ???
 * `utils/boot_struct/built-in.a` Something todo with the boot procedure maybe ???
-* `build_info.o` ???
+* `build_info.o` Preprocessor magic to identify the build
 * `-Wl,--no-whole-archive` Disables the previous `--whole-archive`(i.e. return to normal behaviour)
 * `-lstdc++` Link to C++ runtime
 * `-lsupc++` ???
