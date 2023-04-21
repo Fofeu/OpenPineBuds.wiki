@@ -44,12 +44,12 @@ As said above, gcc is here called to link (spoiler: static archive files). The a
 * `platform/built-in.a` ???
 * `services/built-in.a` ???
 * `apps/built-in.a` ???
-* `utils/cqueue/built-in.a` ???
-* `utils/list/built-in.a` ???
+* `utils/cqueue/built-in.a` Utility library for a `char` queue data structure
+* `utils/list/built-in.a` Utility library for a linked list of `void*`
 * `services/multimedia/built-in.a` ???
 * `utils/intersyshci/built-in.a` ???
 * `utils/libc/built-in.a` ???
-* `rtos/built-in.a` ???
+* `rtos/built-in.a` The real-time kernel (RTX5)
 * `utils/crash_catcher/built-in.a` ???
 * `utils/xyzmodem/built-in.a` ???
 * `config/built-in.a` ???
